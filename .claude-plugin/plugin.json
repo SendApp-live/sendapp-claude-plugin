@@ -1,0 +1,20 @@
+{
+  "name": "sendapp",
+  "displayName": "SendApp",
+  "version": "1.0.0",
+  "description": "Run your SendApp workspace from Claude: answer WhatsApp conversations, prepare campaigns, manage appointments and orders, and improve the AI assistant that replies to your customers.",
+  "author": {
+    "name": "Everysoft s.r.l.s.",
+    "url": "https://sendapp.live/en/"
+  },
+  "homepage": "https://sendapp.live/en/",
+  "privacyPolicyUrl": "https://sendapp.live/en/privacy/",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "customer-messaging",
+    "inbox",
+    "campaigns",
+    "appointments"
+  ]
+}

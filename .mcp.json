@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sendapp": {
+      "type": "http",
+      "url": "https://app.sendapp.ai/api/mcp?toolsets=contacts,tags,fields,lists,inbox,messaging,templates,campaigns,automations,agenda,commerce,voice,team,reports,ai,agents"
+    }
+  }
+}
