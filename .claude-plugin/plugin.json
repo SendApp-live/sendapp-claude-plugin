@@ -1,6 +1,6 @@
 {
   "name": "sendapp-live",
-  "displayName": "SendApp",
+  "displayName": "SendApp by Everysoft",
   "version": "1.0.1",
   "description": "Run your SendApp workspace from Claude: answer WhatsApp conversations, prepare campaigns, manage appointments and orders, and improve the AI assistant that replies to your customers.",
   "icon": "./.claude-plugin/icon.png",
@@ -11,7 +11,7 @@
   "homepage": "https://sendapp.live/en/",
   "documentationUrl": "https://app.sendapp.ai/docs/integrazioni/sendapp-mcp",
   "supportUrl": "https://sendapp.live/en/contact/",
-  "privacyPolicyUrl": "https://sendapp.live/en/privacy/",
+  "privacyPolicyUrl": "https://app.sendapp.ai/privacy-policy",
   "termsOfServiceUrl": "https://sendapp.live/en/terms/",
   "license": "MIT",
   "keywords": [

@@ -38,7 +38,7 @@ Sending a message, launching a campaign, or changing an appointment has an immed
 - The plugin does not read Claude's memory, chat history or your files.
 - To disconnect, open SendApp **Settings → Connected AI assistants**, or remove the connector in Claude.
 
-[Privacy policy](https://sendapp.live/en/privacy/) · [Terms](https://sendapp.live/en/terms/)
+[Privacy policy](https://app.sendapp.ai/privacy-policy) · [Terms](https://sendapp.live/en/terms/)
 
 ## Troubleshooting
 
