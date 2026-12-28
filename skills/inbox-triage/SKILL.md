@@ -26,6 +26,7 @@ For each conversation give the customer's name, what they want in one line, and 
 Show the final text and the recipient, and wait for the user's approval before sending. Approval of one reply does not cover the others, unless the user approves the whole list.
 
 - `send_conversation_reply` sends the message. The AI assistant then stays quiet in that chat for 30 minutes.
+- On a website chat that the AI assistant is answering, SendApp refuses a manual reply. Offer to turn the assistant off in that chat only, with `set_conversation_ai`, and do it after a yes. Send the reply, then ask whether to turn the assistant back on: while it is off, nobody answers there automatically.
 - WhatsApp accepts free text only within 24 hours of the customer's last message. After that, offer an approved template with `get_whatsapp_templates` and `send_whatsapp_template`, and mention that Meta charges for templates.
 - Pass an `idempotency_key` for each send, and reuse the same key if you retry it.
 - `assign_conversation` hands the chat to a colleague from `get_operators`; the team is notified.
