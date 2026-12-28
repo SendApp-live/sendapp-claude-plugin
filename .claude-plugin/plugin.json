@@ -1,9 +1,9 @@
 {
-  "name": "sendapp",
+  "name": "sendapp-live",
   "displayName": "SendApp",
   "version": "1.0.1",
   "description": "Run your SendApp workspace from Claude: answer WhatsApp conversations, prepare campaigns, manage appointments and orders, and improve the AI assistant that replies to your customers.",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Everysoft s.r.l.s.",
     "url": "https://sendapp.live/en/"
